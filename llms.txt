@@ -61,6 +61,7 @@
   - [생리통 진통제, 언제 먹어야 하고 먹어도 아플 땐 무엇을 확인할까](https://kh-alwaysbluehani.co.kr/column-dysmenorrhea-painkillers.html)
   - [자궁근종, 몇 cm면 수술해야 하고 수술 안 하면 어떻게 될까](https://kh-alwaysbluehani.co.kr/column-uterine-fibroids-size-surgery.html)
   - [족저근막염, 낫는 데 얼마나 걸리고 왜 잘 안 나을까](https://kh-alwaysbluehani.co.kr/column-plantar-fasciitis-recovery.html)
+  - [갱년기 증상, 언제부터 시작해서 언제까지 몇 년이나 갈까](https://kh-alwaysbluehani.co.kr/column-menopause-duration.html)
 - [질환백과](https://kh-alwaysbluehani.co.kr/disease/): 질환별 원인·증상·치료와 한의학적 접근
   - [생리통](https://kh-alwaysbluehani.co.kr/disease/dysmenorrhea.html): 생리통의 원인·증상·한의원 치료
   - [난임](https://kh-alwaysbluehani.co.kr/disease/infertility.html): 난임의 원인·증상·한의원 치료
@@ -72,6 +73,8 @@
   - [습관성 유산(반복 유산)](https://kh-alwaysbluehani.co.kr/disease/recurrent-miscarriage.html): 습관성 유산의 원인·증상·한의원 치료
   - [난청(돌발성 난청 포함)](https://kh-alwaysbluehani.co.kr/disease/hearing-loss.html): 난청의 원인·증상·한의원 치료
   - [메니에르병](https://kh-alwaysbluehani.co.kr/disease/menieres-disease.html): 메니에르병의 원인·증상·한의원 치료
+  - [아토피피부염](https://kh-alwaysbluehani.co.kr/disease/atopic-dermatitis.html): 아토피피부염의 원인·증상·한의원 치료
+  - [두드러기](https://kh-alwaysbluehani.co.kr/disease/urticaria.html): 두드러기의 원인·증상·한의원 치료
 
 ## 안내
 
