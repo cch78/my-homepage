@@ -62,6 +62,8 @@
   - [자궁근종, 몇 cm면 수술해야 하고 수술 안 하면 어떻게 될까](https://kh-alwaysbluehani.co.kr/column-uterine-fibroids-size-surgery.html)
   - [족저근막염, 낫는 데 얼마나 걸리고 왜 잘 안 나을까](https://kh-alwaysbluehani.co.kr/column-plantar-fasciitis-recovery.html)
   - [갱년기 증상, 언제부터 시작해서 언제까지 몇 년이나 갈까](https://kh-alwaysbluehani.co.kr/column-menopause-duration.html)
+  - [다낭성난소증후군, 임신할 수 있을까 — 임신 가능성과 준비할 것](https://kh-alwaysbluehani.co.kr/column-pcos-pregnancy.html)
+  - [이명 소리 없애는 법, 정말 있을까 — 혼자 해 볼 수 있는 것과 근거](https://kh-alwaysbluehani.co.kr/column-tinnitus-self-care.html)
 - [질환백과](https://kh-alwaysbluehani.co.kr/disease/): 질환별 원인·증상·치료와 한의학적 접근
   - [생리통](https://kh-alwaysbluehani.co.kr/disease/dysmenorrhea.html): 생리통의 원인·증상·한의원 치료
   - [난임](https://kh-alwaysbluehani.co.kr/disease/infertility.html): 난임의 원인·증상·한의원 치료
@@ -75,6 +77,7 @@
   - [메니에르병](https://kh-alwaysbluehani.co.kr/disease/menieres-disease.html): 메니에르병의 원인·증상·한의원 치료
   - [아토피피부염](https://kh-alwaysbluehani.co.kr/disease/atopic-dermatitis.html): 아토피피부염의 원인·증상·한의원 치료
   - [두드러기](https://kh-alwaysbluehani.co.kr/disease/urticaria.html): 두드러기의 원인·증상·한의원 치료
+  - [한포진](https://kh-alwaysbluehani.co.kr/disease/dyshidrotic-eczema.html): 한포진의 원인·증상·한의원 치료
 
 ## 안내
 
