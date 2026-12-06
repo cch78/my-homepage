@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026. 11. 29.",
+  "lastUpdated": "2026. 12. 6.",
   "sources": {
     "naver": {
       "name": "네이버 플레이스",
       "url": "https://map.naver.com/p/entry/place/1471666703",
-      "count": 56
+      "count": 57
     },
     "kakao": {
       "name": "카카오맵",
@@ -18,6 +18,14 @@
     }
   },
   "reviews": [
+    {
+      "id": "naver_6b12846a2479c94f1e953b10",
+      "source": "naver",
+      "author": "ssy9793",
+      "rating": 5,
+      "date": "2026-12-04",
+      "text": "딸이 다이어트해서 저도같이 동참하려구요 원장님 설명 너무잘해주시고 목디스크도 교정해주시고 너무 시원하고 감사합니다! 원장님 멋지세요!♥"
+    },
     {
       "id": "naver_6b050d9657f06e212cb98b44",
       "source": "naver",
