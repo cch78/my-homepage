@@ -80,6 +80,7 @@
   - [두드러기](https://kh-alwaysbluehani.co.kr/disease/urticaria.html): 두드러기의 원인·증상·한의원 치료
   - [한포진](https://kh-alwaysbluehani.co.kr/disease/dyshidrotic-eczema.html): 한포진의 원인·증상·한의원 치료
   - [지루피부염](https://kh-alwaysbluehani.co.kr/disease/seborrheic-dermatitis.html): 지루피부염의 원인·증상·한의원 치료
+  - [여드름](https://kh-alwaysbluehani.co.kr/disease/acne.html): 여드름의 원인·증상·한의원 치료
 
 ## 안내
 
