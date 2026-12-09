@@ -65,6 +65,7 @@
   - [다낭성난소증후군, 임신할 수 있을까 — 임신 가능성과 준비할 것](https://kh-alwaysbluehani.co.kr/column-pcos-pregnancy.html)
   - [이명 소리 없애는 법, 정말 있을까 — 혼자 해 볼 수 있는 것과 근거](https://kh-alwaysbluehani.co.kr/column-tinnitus-self-care.html)
   - [스테로이드 연고 부작용, 얼마나 바르면 생기고 끊으면 괜찮을까](https://kh-alwaysbluehani.co.kr/column-topical-steroid-side-effects.html)
+  - [돌발성 난청 골든타임, 지나면 회복이 안 될까 — 회복 가능성과 회복 기간](https://kh-alwaysbluehani.co.kr/column-sudden-hearing-loss-recovery.html)
 - [질환백과](https://kh-alwaysbluehani.co.kr/disease/): 질환별 원인·증상·치료와 한의학적 접근
   - [생리통](https://kh-alwaysbluehani.co.kr/disease/dysmenorrhea.html): 생리통의 원인·증상·한의원 치료
   - [난임](https://kh-alwaysbluehani.co.kr/disease/infertility.html): 난임의 원인·증상·한의원 치료
@@ -81,6 +82,7 @@
   - [한포진](https://kh-alwaysbluehani.co.kr/disease/dyshidrotic-eczema.html): 한포진의 원인·증상·한의원 치료
   - [지루피부염](https://kh-alwaysbluehani.co.kr/disease/seborrheic-dermatitis.html): 지루피부염의 원인·증상·한의원 치료
   - [여드름](https://kh-alwaysbluehani.co.kr/disease/acne.html): 여드름의 원인·증상·한의원 치료
+  - [건선](https://kh-alwaysbluehani.co.kr/disease/psoriasis.html): 건선의 원인·증상·한의원 치료
 
 ## 안내
 
