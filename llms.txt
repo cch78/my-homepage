@@ -84,6 +84,7 @@
   - [지루피부염](https://kh-alwaysbluehani.co.kr/disease/seborrheic-dermatitis.html): 지루피부염의 원인·증상·한의원 치료
   - [여드름](https://kh-alwaysbluehani.co.kr/disease/acne.html): 여드름의 원인·증상·한의원 치료
   - [건선](https://kh-alwaysbluehani.co.kr/disease/psoriasis.html): 건선의 원인·증상·한의원 치료
+  - [주사피부염(안면홍조)](https://kh-alwaysbluehani.co.kr/disease/rosacea.html): 주사피부염의 원인·증상·한의원 치료
 
 ## 안내
 
