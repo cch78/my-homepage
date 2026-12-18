@@ -68,6 +68,7 @@
   - [돌발성 난청 골든타임, 지나면 회복이 안 될까 — 회복 가능성과 회복 기간](https://kh-alwaysbluehani.co.kr/column-sudden-hearing-loss-recovery.html)
   - [항히스타민제 장기복용, 괜찮을까 — 만성 두드러기 약을 오래 먹을 때 알아둘 것](https://kh-alwaysbluehani.co.kr/column-antihistamine-long-term-use.html)
   - [이소티논(여드름약) 부작용, 어디까지 흔하고 언제 멈춰야 할까 — 임신·술·헌혈까지](https://kh-alwaysbluehani.co.kr/column-isotretinoin-side-effects.html)
+  - [다낭성, 살이 왜 안 빠질까 — 빼는 법과 메트포르민·마운자로·이노시톨은 어디까지 도울까](https://kh-alwaysbluehani.co.kr/column-pcos-weight-loss.html)
 - [질환백과](https://kh-alwaysbluehani.co.kr/disease/): 질환별 원인·증상·치료와 한의학적 접근
   - [생리통](https://kh-alwaysbluehani.co.kr/disease/dysmenorrhea.html): 생리통의 원인·증상·한의원 치료
   - [난임](https://kh-alwaysbluehani.co.kr/disease/infertility.html): 난임의 원인·증상·한의원 치료
