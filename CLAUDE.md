@@ -36,12 +36,14 @@
 | `crawler/`, `data/reviews.json` | 리뷰 크롤러와 데이터 |
 | `resource/` | 이미지. `og-default.jpg`는 공통 OG 썸네일 |
 | `sitemap.xml`, `sitemap-disease.xml`, `robots.txt`, `llms.txt` | 검색·AI용 파일 |
+| `rss.xml` | 칼럼·질환백과 RSS(네이버 서치어드바이저 제출용). 발행 스크립트가 자동 생성 |
+| `favicon.ico`, `favicon-192.png`, `apple-touch-icon.png` | 파비콘(로고 아이콘). 모든 페이지 `<head>`에 링크 |
 
 ### 생성기 출력물 (직접 수정 금지)
 
 질환백과와 일부 칼럼은 저장소 밖(로컬 전용 폴더)의 원고로 생성기가 만듭니다. 아래 파일을 직접 고치면 다음 생성 때 덮어써집니다.
 
-- `disease/*.html`, `disease/index.html`, `sitemap-disease.xml`
+- `disease/*.html`, `disease/index.html`, `sitemap-disease.xml`, `rss.xml`
 - 생성기가 만든 `column-*.html`
 - `column.html`의 `<!-- COLUMN-LIST:START … END -->` 구역
 - `index.html`의 `<!-- INDEX-COLUMN:START … END -->` 구역
