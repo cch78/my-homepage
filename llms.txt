@@ -72,6 +72,7 @@
   - [유산 후 임신, 언제부터 다시 시도해도 될까 — 첫 생리·몸조리·다음 임신 준비](https://kh-alwaysbluehani.co.kr/column-miscarriage-next-pregnancy.html)
   - [갱년기 불면증, 왜 자꾸 깨고 어떻게 해야 다시 잘 수 있을까 — 멜라토닌·수면제·호르몬까지](https://kh-alwaysbluehani.co.kr/column-menopause-insomnia.html)
   - [자궁근종 생리통, 진통제 먹어도 될까 — 생리량 많을 때·빈혈·통증 위치까지](https://kh-alwaysbluehani.co.kr/column-uterine-fibroids-period-pain.html)
+  - [이석증, 혼자 고칠 수 있을까 — 자가치료 운동·재발 방지·메니에르와 차이](https://kh-alwaysbluehani.co.kr/column-bppv-self-treatment.html)
 - [질환백과](https://kh-alwaysbluehani.co.kr/disease/): 질환별 원인·증상·치료와 한의학적 접근
   - [생리통](https://kh-alwaysbluehani.co.kr/disease/dysmenorrhea.html): 생리통의 원인·증상·한의원 치료
   - [난임](https://kh-alwaysbluehani.co.kr/disease/infertility.html): 난임의 원인·증상·한의원 치료
@@ -94,6 +95,7 @@
   - [질염](https://kh-alwaysbluehani.co.kr/disease/vaginitis.html): 질염의 원인·증상·한의원 치료
   - [방광염](https://kh-alwaysbluehani.co.kr/disease/cystitis.html): 방광염의 원인·증상·한의원 치료
   - [입덧](https://kh-alwaysbluehani.co.kr/disease/morning-sickness.html): 입덧의 원인·증상·한의원 치료
+  - [요실금](https://kh-alwaysbluehani.co.kr/disease/urinary-incontinence.html): 요실금의 원인·증상·한의원 치료
 
 ## 안내
 
