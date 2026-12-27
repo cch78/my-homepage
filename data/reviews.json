@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026. 12. 6.",
+  "lastUpdated": "2026. 12. 27.",
   "sources": {
     "naver": {
       "name": "네이버 플레이스",
       "url": "https://map.naver.com/p/entry/place/1471666703",
-      "count": 57
+      "count": 59
     },
     "kakao": {
       "name": "카카오맵",
@@ -18,6 +18,22 @@
     }
   },
   "reviews": [
+    {
+      "id": "naver_6b2cd8ce9bed4d046fb8f6e9",
+      "source": "naver",
+      "author": "ilhyun2008",
+      "rating": 5,
+      "date": "2026-12-24",
+      "text": "안면마비 흑흑 열심히 치료 받아볼께요~~♡"
+    },
+    {
+      "id": "naver_6b2ce832014c060a4f2716cc",
+      "source": "naver",
+      "author": "ilhyun2008",
+      "rating": 5,
+      "date": "2026-12-24",
+      "text": "23일 약 받았어요 하루 두팩씩 잘 챙겨먹을께요~~"
+    },
     {
       "id": "naver_6b12846a2479c94f1e953b10",
       "source": "naver",
